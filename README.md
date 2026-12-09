@@ -15,7 +15,7 @@ Based in Rio de Janeiro, with a degree in Databases from UNESA.
 ### 📂 Projects
 
 - **[CronosComex](https://github.com/rodrigo-norys/cronoscomex)**: a dashboard in use by a customs clearance professional, built as a volunteer and maintained by me on his Windows machine. The `.claude/` folder shows how AI works in the project: reviewer subagents, skills and guard hooks.
-- **[Student Management System](https://github.com/rodrigo-norys/student-management-system)**: full-stack school management with Node.js, React and MariaDB, deployed with Docker and Caddy, over HTTPS. Demo: [sisbodeveloper.com.br](https://sisbodeveloper.com.br)
+- **[Student Management System](https://github.com/rodrigo-norys/student-management-system)**: full-stack school management with Node.js, React and MariaDB, deployed with Docker and Caddy, over HTTPS.
 
 ---
 
